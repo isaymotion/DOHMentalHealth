@@ -1,4 +1,6 @@
 # MindPlan Interactive Learning
+**v2.41.0 · December 2026** adds an Offline copy panel (see whether the whole app is saved on this device, download or remove it) and makes the service worker clear only MindPlan's own caches, so it no longer removes the offline copies of the other isaymotion apps.
+
 **v2.40.1 · October 2026 · Release 20 Pass 2** updates the browser favicon, installable app icons, iOS home-screen icon, and in-app header brand mark to use the supplied MindPlan pixel-art brain emblem. The icon is included in the offline cache.
 
 MindPlan is a static, offline-first study app for psychiatry residents using the **Philippine National Mental Health Strategic Plan 2019–2023** as its curriculum source.
