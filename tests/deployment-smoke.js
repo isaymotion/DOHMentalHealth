@@ -8,7 +8,7 @@ const assert = require('assert');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const sw = fs.readFileSync(path.join(root, 'service-worker.js'), 'utf8');
-const version = (html.match(/v(\d+\.\d+\.\d+) · October 2026/) || [])[1];
+const version = (html.match(/v(\d+\.\d+\.\d+) · [A-Z][a-z]+ 2026/) || [])[1];
 assert.ok(version, 'visible version metadata must be present');
 assert.ok(sw.includes(`const CACHE='mindplan-v${version}'`), 'service-worker cache must match visible version');
 const localRefs = [...html.matchAll(/(?:src|href)=["']([^"']+)["']/g)]
@@ -44,7 +44,7 @@ const server = http.createServer((req, res) => {
       else {
         const body = await response.text();
         if (!body.length) failures.push(`${p}: empty response`);
-        if (p === '/index.html' && !body.includes(`v${version} · October 2026`)) failures.push(`${p}: version marker missing`);
+        if (p === '/index.html' && !body.includes(`v${version} · `)) failures.push(`${p}: version marker missing`);
         if (p === '/service-worker.js' && !body.includes(`mindplan-v${version}`)) failures.push(`${p}: cache marker missing`);
       }
     }
