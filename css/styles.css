@@ -283,3 +283,6 @@ button,.btn,.nav-item{min-height:42px}
 .jump__k{font:700 .72rem/1.2 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
 .jump__t{font:700 1rem/1.3 var(--sans)}
 .jump__list{display:grid;gap:.5rem;padding:4px 10px 12px}
+
+/* v2.44.0: long slash-joined terms must not push the Study Guide sideways on phones */
+.study-content,.study-section{overflow-wrap:break-word}
