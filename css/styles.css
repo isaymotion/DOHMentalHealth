@@ -40,3 +40,22 @@ button:disabled{cursor:not-allowed;opacity:.62}
 
 /* Release 17 Pass 1: curriculum crosswalk */
 .curriculum-theme details{margin-top:1rem;border-top:1px solid var(--line);padding-top:.8rem}.curriculum-theme summary{cursor:pointer;font-weight:650;padding:.45rem 0}.curriculum-resource-group{margin:.8rem 0}.curriculum-resource-group h3{font-size:.95rem;margin:.6rem 0}.curriculum-resource-list{padding-left:1.15rem;margin:.3rem 0}.curriculum-resource-list li{margin:.4rem 0}.text-link{font:inherit;color:var(--accent);text-align:left;text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;cursor:pointer}.text-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.stat-card{background:var(--surface-2,var(--card));border:1px solid var(--line);border-radius:var(--radius,14px);padding:1rem;display:flex;flex-direction:column;gap:.3rem}.stat-card strong{font-size:1.6rem}.stat-card span{font-size:.85rem;color:var(--muted)}@media(max-width:620px){.curriculum-theme .section-head{align-items:flex-start}.curriculum-resource-list li{overflow-wrap:anywhere}}
+
+/* Phone top bar and Display sheet (Dec 2026): one row with search behind its icon, text size and theme in Aa */
+body{--ds-bg:var(--panel);--ds-ink:var(--text);--ds-line:var(--line);--ds-on:var(--accent);--ds-onink:#06231e}
+#searchToggle{display:none}#searchToggle svg{width:20px;height:20px}
+@media(max-width:900px){.source-chip{display:none}}
+@media(max-width:600px){
+.topbar{min-height:58px;flex-wrap:nowrap;padding:.4rem .7rem;gap:.5rem}
+.back-button{background:transparent;color:var(--text);border-color:transparent;box-shadow:none;min-width:40px;padding:.5rem}.back-button span{display:none}
+.topbar .brand{flex:1 1 auto;min-width:0}
+.top-actions{order:2;flex:0 0 auto;width:auto;gap:.2rem}
+#searchToggle{display:grid;place-items:center}.top-actions .icon-button{border-color:transparent;background:transparent;width:42px;height:42px}
+.global-search{display:none}
+body.search-open .global-search{display:block;position:absolute;left:.7rem;right:.7rem;top:100%;width:auto;margin-top:.4rem;z-index:6}
+}
+@media(max-width:600px){
+.sidebar{top:58px}
+.hero:has(>.eyebrow){padding:.4rem 0 0;border:0;background:none;box-shadow:none}
+.hero h1{font-size:1.6rem;line-height:1.2}
+}

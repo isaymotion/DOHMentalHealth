@@ -1,5 +1,5 @@
 # MindPlan Interactive Learning
-**v2.41.0 · December 2026** adds an Offline copy panel (see whether the whole app is saved on this device, download or remove it) and makes the service worker clear only MindPlan's own caches, so it no longer removes the offline copies of the other isaymotion apps.
+**v2.42.0 · December 2026** gives phones a one-row top bar with a search button, and puts text size and light or dark mode behind the Aa button. **v2.41.0** added an Offline copy panel (see whether the whole app is saved on this device, download or remove it) and makes the service worker clear only MindPlan's own caches, so it no longer removes the offline copies of the other isaymotion apps.
 
 **v2.40.1 · October 2026 · Release 20 Pass 2** updates the browser favicon, installable app icons, iOS home-screen icon, and in-app header brand mark to use the supplied MindPlan pixel-art brain emblem. The icon is included in the offline cache.
 
